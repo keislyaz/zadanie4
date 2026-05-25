@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5e0e8;
+    padding: 30px;
+}
+.container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+.error {
+    border: 2px solid red;
+    background: #ffe6e6;
+}
+.error-text {
+    color: red;
+    font-size: 12px;
+}
+button {
+    background: #c2819b;
+    color: white;
+    padding: 10px;
+    width: 100%;
+}
+.success {
+    background: #d4edda;
+    padding: 10px;
+    margin-bottom: 15px;
+}
